@@ -1,0 +1,15 @@
+# OCTO-AGI Configuration Example
+# Copy this file to .env and modify as needed
+
+# System Settings
+DEBUG=false
+LOG_LEVEL=INFO
+
+# UMG OS Settings
+UMG_ENABLED=true
+
+# Tetrahedral Spatial Reasoning Settings
+TSR_ENABLED=true
+
+# Deschooled Consciousness Settings
+DC_ENABLED=true
