@@ -21,16 +21,21 @@ def check_dependencies():
     """Check if required dependencies are available."""
     print("\nChecking dependencies...")
     
-    required = ["numpy", "scipy", "yaml"]
+    # Map package names to their import names
+    required = {
+        "numpy": "numpy",
+        "scipy": "scipy", 
+        "pyyaml": "yaml"
+    }
     missing = []
     
-    for package in required:
+    for package_name, import_name in required.items():
         try:
-            __import__(package)
-            print(f"  ✓ {package}")
+            __import__(import_name)
+            print(f"  ✓ {package_name}")
         except ImportError:
-            print(f"  ✗ {package} (missing)")
-            missing.append(package)
+            print(f"  ✗ {package_name} (missing)")
+            missing.append(package_name)
     
     if missing:
         print("\nMissing dependencies detected.")
